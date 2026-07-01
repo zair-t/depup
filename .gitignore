@@ -1,0 +1,8 @@
+/depup
+
+*.test
+*.out
+/vendor/
+
+.idea/
+.vscode/
